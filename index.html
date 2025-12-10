@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Added user-scalable=no to prevent mobile zoom interfering with touch interactions -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Golden Emerald Christmas</title>
+    
+    <!-- Google Fonts Imports -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Import Pacifico (Home Title), Lobster (Tree Title), and Pinyon Script (Signature/Light) -->
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Pacifico&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              gold: '#D4AF37',
+              emerald: '#046307',
+              deepRed: '#500000',
+            },
+            fontFamily: {
+              serif: ['"Bangla MN"', '"Noteworthy"', 'serif'],
+              // Existing mappings
+              pilgi: ['"Pacifico"', 'cursive'],
+              zapfino: ['"Pacifico"', 'cursive'],
+              bradley: ['"Bradley Hand"', '"Bradley Hand ITC"', 'cursive'],
+              // New mappings
+              lobster: ['"Lobster"', 'cursive'],
+              pacifico: ['"Pacifico"', 'cursive'],
+              lightScript: ['"Pinyon Script"', 'cursive'], // For the "Light" signature look
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      /* touch-action: none prevents browser scrolling/zooming gestures on the canvas */
+      body, html { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background-color: #000; touch-action: none; }
+      #root { width: 100%; height: 100%; }
+    </style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
